@@ -1,5 +1,6 @@
 # coregold-usdt-vcc-local-ssd-inference-hybrid-ai-savings-guide
-11 月 26 日本地推理工具 Magnitude 靠 SSD 卸载技术让 24GB 显存的 RTX 3090 成功跑出 66GB 大模型，引发极客圈刷屏——聊聊“本地开源模型 + 云端顶尖闭源 API”混合搭配时，怎么用 CoreGold 虚拟卡 把每一分工具预算花在刀刃上。
+👉<img width="1983" height="793" alt="c28dd360c64acb853905521a9fad6181" src="https://github.com/user-attachments/assets/8b18104a-a5d0-4ca4-b22c-cc3090a7698b" />
+11 月 26 日本地推理工具 Magnitude 靠 SSD 卸载 技术让 24GB 显存的 RTX 3090 成功跑出 66GB 大模型，引发极客圈刷屏——聊聊“本地开源模型 + 云端顶尖闭源 API”混合搭配时，怎么用 CoreGold 虚拟卡 把每一分工具预算花在刀刃上。
 # ⚡ 24GB 显存用 SSD 跑出 66B 大模型！“本地开源 + 云端闭源”混合架构怎么省钱？
 
 2026 年 11 月 26 日，一款名为 **Magnitude** 的本地推理工具在开发者社区走红——它通过优化 SSD 固态硬盘内存卸载，在一张 24GB 显存的消费级显卡上成功跑起了 66GB 参数大模型（速度达 41 tokens/s），同日蚂蚁也发布了轻量化模型 **Ling-3.2-air**。
@@ -52,5 +53,5 @@
 ### 🚀 立即注册 CoreGold，打造你的高性价比混合 AI 开发工作流
 
 
-👉<img width="1983" height="793" alt="c28dd360c64acb853905521a9fad6181" src="https://github.com/user-attachments/assets/8b18104a-a5d0-4ca4-b22c-cc3090a7698b" />
+ 
  **[点击前往 CoreGold 官方网站注册开卡](https://app.coregold.io/signup?invite_code=ADvlj9b)** 
